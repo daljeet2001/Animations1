@@ -1,10 +1,11 @@
 import Component1 from "./components/motiondiv";
 import Task1 from "./components/task1";
+import AnimatePresen from "./components/animatePresence";
 export default function Home() {
   return (
-    <div className="h-screen bg-white">
+    <div className=" bg-[#8e8e8e]">
 
-      <Task1 text={"Submit"}/>
+      <AnimatePresen/>
      
     </div>
   );
